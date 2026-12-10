@@ -10,7 +10,7 @@
 
 **Build a professional landing page in minutes. No coding experience needed.**
 
-[![License MIT](https://img.shields.io/github/license/Hainrixz/claude-webkit?style=flat-square&label=license&labelColor=2A241D&color=C2562F)](LICENSE)
+[![License MIT](https://img.shields.io/github/license/soyenriquerocha/claude-webkit?style=flat-square&label=license&labelColor=2A241D&color=C2562F)](LICENSE)
 [![21 bundled skills](https://img.shields.io/badge/bundled_skills-21-C2562F?style=flat-square&labelColor=2A241D)](#bundled-skills)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-C2562F?style=flat-square&labelColor=2A241D)](#tech-stack)
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-C2562F?style=flat-square&labelColor=2A241D)](#tech-stack)
@@ -76,7 +76,7 @@ If you see `v18.0.0` or higher, you're good. If not:
 
 Then run:
 ```bash
-git clone https://github.com/Hainrixz/claude-webkit.git
+git clone https://github.com/soyenriquerocha/claude-webkit.git
 cd claude-webkit
 ```
 

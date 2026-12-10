@@ -10,7 +10,7 @@
 
 **Construye una pagina web profesional en minutos. No necesitas saber programar.**
 
-[![Licencia MIT](https://img.shields.io/github/license/Hainrixz/claude-webkit?style=flat-square&label=licencia&labelColor=2A241D&color=C2562F)](LICENSE)
+[![Licencia MIT](https://img.shields.io/github/license/soyenriquerocha/claude-webkit?style=flat-square&label=licencia&labelColor=2A241D&color=C2562F)](LICENSE)
 [![21 skills incluidos](https://img.shields.io/badge/skills_incluidos-21-C2562F?style=flat-square&labelColor=2A241D)](#skills-incluidos)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-C2562F?style=flat-square&labelColor=2A241D)](#stack-tecnologico)
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-C2562F?style=flat-square&labelColor=2A241D)](#stack-tecnologico)
@@ -76,7 +76,7 @@ Si ves `v18.0.0` o superior, estas bien. Si no:
 
 Luego corre:
 ```bash
-git clone https://github.com/Hainrixz/claude-webkit.git
+git clone https://github.com/soyenriquerocha/claude-webkit.git
 cd claude-webkit
 ```
 

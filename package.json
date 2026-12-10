@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Hainrixz/claude-webkit.git"
+    "url": "https://github.com/soyenriquerocha/claude-webkit.git"
   },
   "scripts": {
     "hero": "node docs/assets/hero/render.mjs",
